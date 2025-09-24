@@ -1,0 +1,15 @@
+footer{
+    background-color: rgba(0, 0, 0, 0.568);
+    padding: 20px;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;   
+}
+p{
+    color: rgb(255, 255, 255);
+    margin: 0 10px;
+    text-decoration: none;
+    padding: 10px 20px;
+}
