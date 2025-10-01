@@ -1,11 +1,14 @@
 <h1>Productos más vendidos</h1>
-<div class="contenedor-cards">
-  <div class="card" *ngFor="let p of productos">
-    <img [src]="p.imagen" alt="{{p.nombre}}">
-    <div class="card-body">
-      <h3>{{ p.nombre }}</h3>
-      <p>{{ p.descripcion }}</p>
-      <button class="btn">Leer más</button>
-    </div>
-  </div>
-</div>
+<section class="productos">
+    @for(producto of productos; track producto.id){
+      <article  class="producto">
+        <img [src]="producto.imagen" [alt]="producto.nombre">
+        <h3>{{producto.nombre}}</h3>
+        <p>{{producto.descripcion}}</p>
+        <strong>{{producto.precio}}</strong>
+        <br>
+        <button>ver mas</button>
+      </article>
+    }
+
+</section>
